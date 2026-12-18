@@ -1,0 +1,14 @@
+.build.*/
+__pycache__/
+.DS_Store
+/models/
+/bin/
+.venv/
+*.gguf
+*.log
+*.jsonl
+*.pyc
+*.env
+.env*
+qwen-imac
+*.zip
